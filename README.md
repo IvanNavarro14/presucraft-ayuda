@@ -1,5 +1,14 @@
-# Ayuda de PresuCraft
+# Ayuda pública de las apps
 
-Documentación pública de soporte. No contiene el código de la aplicación ni datos de revisión.
+Este repositorio reúne el soporte público de TourneyPlay, PrismAgenda Care, PrismAgenda Tattoo y PresuCraft. GitHub Pages sirve la carpeta `docs/`. El portal no tiene formularios, pagos, cuentas de usuario ni analítica propia.
 
-GitHub Pages sirve la carpeta `docs/`. El sitio no tiene formularios, pagos ni inicio de sesión.
+| Ruta | Contenido |
+| --- | --- |
+| `/` | Índice de las apps |
+| `/torneos/soporte/` | Soporte de TourneyPlay |
+| `/agendas/soporte/` | Soporte de PrismAgenda Care y Tattoo |
+| `/soporte/` | Soporte de PresuCraft |
+| `/privacidad/` | Política de privacidad de PresuCraft |
+| `/legal/` | Titular del portal, contacto, alojamiento y licencia estándar de App Store |
+
+Los enlaces de privacidad y soporte ya utilizados por PresuCraft conservan sus rutas.
