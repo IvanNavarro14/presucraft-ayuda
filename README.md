@@ -6,7 +6,9 @@ Este repositorio reúne el soporte público de TourneyPlay, PrismAgenda Care, Pr
 | --- | --- |
 | `/` | Índice de las apps |
 | `/torneos/soporte/` | Soporte de TourneyPlay |
+| `/torneos/privacidad/` | Política de privacidad de TourneyPlay |
 | `/agendas/soporte/` | Soporte de PrismAgenda Care y Tattoo |
+| `/agendas/privacidad/` | Política de privacidad de PrismAgenda Care y Tattoo |
 | `/soporte/` | Soporte de PresuCraft |
 | `/privacidad/` | Política de privacidad de PresuCraft |
 | `/legal/` | Titular del portal, contacto, alojamiento y licencia estándar de App Store |
